@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Rthanya 👋
 
-<!--
-**Rthanya-cse/Rthanya-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering | 3rd Year Student
+💻 Full Stack Developer | Internship Completed
+☁️ AWS Cloud Certified | Cloud Enthusiast
+📱 Passionate about App Development
 
-Here are some ideas to get you started:
+🚀 What I Do:
+- Building full-stack web applications
+- Exploring cloud solutions with AWS
+- Creating mobile apps that solve real problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 What I'm Good At:
+- Leading teams & taking ownership
+- Collaborating & learning with others
+- Turning ideas into working projects
+
+📫 Let's connect and build something great together!
