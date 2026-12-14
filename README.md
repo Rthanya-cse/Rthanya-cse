@@ -16,3 +16,5 @@ Hi, I'm Rthanya 👋
 - Turning ideas into working projects
 
 📫 Let's connect and build something great together!
+🔗 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/rthanya-s-221a3b33b)
